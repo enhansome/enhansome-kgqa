@@ -1,6 +1,6 @@
 # Awesome-knowledge-graph-question-answering with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 543,999 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,474 | 🐛 103 | 📅 2026-09-02
 
 TO BE CONTINUED :soon:
 
@@ -68,7 +68,7 @@ TO BE CONTINUED :soon:
 
 :star: **ACL 2015**-[**Semantic Parsing via Staged Query Graph Generation: Question Answering with Knowledge Base**](https://www.microsoft.com/en-us/research/publication/semantic-parsing-via-staged-query-graph-generation-question-answering-with-knowledge-base/):smile:[\[code\]](https://github.com/scottyih/STAGG) ⭐ 112 | 🐛 1 | 🌐 Batchfile | 📅 2016-08-26
 
-* **COLING 2018**-[Modeling Semantics with Gated Graph Neural Networks for Knowledge Base Question Answering](https://www.aclweb.org/anthology/C18-1280.pdf):smile:[\[code\]](https://github.com/UKPLab/coling2018-graph-neural-networks-question-answering) ⭐ 175 | 🐛 9 | 🌐 Python | 📅 2020-02-12
+* **COLING 2018**-[Modeling Semantics with Gated Graph Neural Networks for Knowledge Base Question Answering](https://www.aclweb.org/anthology/C18-1280.pdf):smile:[\[code\]](https://github.com/UKPLab/coling2018-graph-neural-networks-question-answering) ⭐ 174 | 🐛 9 | 🌐 Python | 📅 2020-02-12
 
 * **EMNLP 2018**-[A State-transition Framework to Answer Complex Questions over Knowledge Base](https://www.aclweb.org/anthology/D18-1234.pdf)
 
@@ -111,7 +111,7 @@ TO BE CONTINUED :soon:
 
 :star:  [**Awesome knowledge graph**](https://github.com/shaoxiongji/awesome-knowledge-graph) ⭐ 1,806 | 🐛 1 | 🌐 JavaScript | 📅 2022-10-07
 
-:star:  [**A demo of KGQA for movies**](https://github.com/SimmerChan/KG-demo-for-movie) ⭐ 1,334 | 🐛 15 | 🌐 Python | 📅 2022-08-06 (python2.7 jena)
+:star:  [**A demo of KGQA for movies**](https://github.com/SimmerChan/KG-demo-for-movie) ⭐ 1,333 | 🐛 15 | 🌐 Python | 📅 2022-08-06 (python2.7 jena)
 
 :star:  [**A trial of kbqa based on bert for NLPCC2016/2017 Task 5**](https://github.com/WenRichard/KBQA-BERT) ⭐ 1,470 | 🐛 21 | 🌐 Python | 📅 2021-12-16(BERT python3 tensorflow)
 
@@ -123,7 +123,7 @@ TO BE CONTINUED :soon:
 
 * [KGQA for The Stones](https://github.com/chizhu/KGQA_HLM) ⭐ 1,345 | 🐛 15 | 🌐 HTML | 📅 2019-04-23(neo4j)
 
-* [A tutorial and implement of disease centered Medical knowledge graph and qa system based on it](https://github.com/SimmerChan/KG-demo-for-movie) ⭐ 1,334 | 🐛 15 | 🌐 Python | 📅 2022-08-06 (python3 neo4j)
+* [A tutorial and implement of disease centered Medical knowledge graph and qa system based on it](https://github.com/SimmerChan/KG-demo-for-movie) ⭐ 1,333 | 🐛 15 | 🌐 Python | 📅 2022-08-06 (python3 neo4j)
 
 * [Recommend system for douban based on KG](https://github.com/mattzheng/DouBanRecommend) ⭐ 265 | 🐛 5 | 🌐 Python | 📅 2021-01-30
 
@@ -155,17 +155,17 @@ TO BE CONTINUED :soon:
 
 :star:  [**OpenKE: An Open-source Framework for Knowledge Embedding**](https://github.com/thunlp/OpenKE) ⭐ 4,059 | 🐛 32 | 🌐 Python | 📅 2024-01-10
 
-* [Mapping a variable-length sentence to a fixed-length vector using BERT model ](https://github.com/hanxiao/bert-as-service) ⭐ 12,843 | 🐛 304 | 🌐 Python | 📅 2024-01-23
+* [Mapping a variable-length sentence to a fixed-length vector using BERT model ](https://github.com/hanxiao/bert-as-service) ⭐ 12,840 | 🐛 304 | 🌐 Python | 📅 2024-01-23
 
-* [Annotation tool: doccano](https://github.com/chakki-works/doccano) ⭐ 10,818 | 🐛 402 | 🌐 Python | 📅 2026-04-14
+* [Annotation tool: doccano](https://github.com/chakki-works/doccano) ⭐ 10,820 | 🐛 402 | 🌐 Python | 📅 2026-04-14
 
-* [OpenNRE: An Open-Source Package for Neural Relation Extraction (NRE) implemented in TensorFlow](https://github.com/thunlp/OpenNRE/) ⭐ 4,466 | 🐛 19 | 🌐 Python | 📅 2024-01-10, [NER paper](https://github.com/thunlp/NREPapers) ⭐ 1,018 | 🐛 2 | 🌐 TeX | 📅 2020-11-10
+* [OpenNRE: An Open-Source Package for Neural Relation Extraction (NRE) implemented in TensorFlow](https://github.com/thunlp/OpenNRE/) ⭐ 4,464 | 🐛 19 | 🌐 Python | 📅 2024-01-10, [NER paper](https://github.com/thunlp/NREPapers) ⭐ 1,018 | 🐛 2 | 🌐 TeX | 📅 2020-11-10
 
 * [DeepDive: a system to extract value from dark data](https://github.com/HazyResearch/deepdive) ⭐ 1,978 | 🐛 81 | 🌐 Shell | 📅 2022-06-09, [Homepage](http://deepdive.stanford.edu/), [Papers](https://github.com/HazyResearch/deepdive/blob/master/doc/papers.md) ⭐ 1,978 | 🐛 81 | 🌐 Shell | 📅 2022-06-09
 
 * [Useful tools & lecture related to data science(中文)](https://github.com/BrambleXu/knowledge-graph-learning/issues/131) ⭐ 783 | 🐛 377 | 📅 2026-08-26
 
-* [A KBQA system based on DBpedia](https://github.com/pkumod/gAnswer) ⭐ 379 | 🐛 38 | 🌐 Java | 📅 2022-07-20
+* [A KBQA system based on DBpedia](https://github.com/pkumod/gAnswer) ⭐ 378 | 🐛 38 | 🌐 Java | 📅 2022-07-20
 
 * [NLPCC-MH 中文多跳问答数据集](https://github.com/wavewangyue/NLPCC-MH) ⭐ 83 | 🐛 3 | 📅 2018-10-08
 
@@ -183,4 +183,4 @@ TO BE CONTINUED :soon:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

@@ -230,7 +230,7 @@
                 "open_issues": 9,
                 "owner": "UKPLab",
                 "repo": "coling2018-graph-neural-networks-question-answering",
-                "stars": 175,
+                "stars": 174,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:21:54.845Z"
@@ -502,7 +502,7 @@
             "open_issues": 15,
             "owner": "SimmerChan",
             "repo": "KG-demo-for-movie",
-            "stars": 1334,
+            "stars": 1333,
             "topics": [
               "knowledge-graph",
               "question-answering"
@@ -657,7 +657,7 @@
             "open_issues": 15,
             "owner": "SimmerChan",
             "repo": "KG-demo-for-movie",
-            "stars": 1334,
+            "stars": 1333,
             "topics": [
               "knowledge-graph",
               "question-answering"
@@ -794,7 +794,7 @@
             "open_issues": 304,
             "owner": "jina-ai",
             "repo": "clip-as-service",
-            "stars": 12843,
+            "stars": 12840,
             "topics": [
               "bert",
               "bert-as-service",
@@ -831,7 +831,7 @@
             "open_issues": 402,
             "owner": "doccano",
             "repo": "doccano",
-            "stars": 10818,
+            "stars": 10820,
             "topics": [
               "annotation-tool",
               "data-labeling",
@@ -865,7 +865,7 @@
             "open_issues": 19,
             "owner": "thunlp",
             "repo": "OpenNRE",
-            "stars": 4466,
+            "stars": 4464,
             "topics": [
               "relation-extraction"
             ]
@@ -934,7 +934,7 @@
             "open_issues": 38,
             "owner": "pkumod",
             "repo": "gAnswer",
-            "stars": 379,
+            "stars": 378,
             "topics": [
               "dbpedia",
               "question-answering",
@@ -970,7 +970,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:16:24.779Z",
+    "last_updated": "2026-11-29T02:01:24.297Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of some materials of knowledge graph question answering",
