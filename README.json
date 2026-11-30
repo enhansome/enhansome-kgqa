@@ -463,7 +463,7 @@
             "open_issues": 1,
             "owner": "shaoxiongji",
             "repo": "knowledge-graphs",
-            "stars": 1806,
+            "stars": 1807,
             "topics": [
               "commonsense",
               "cross-modal",
@@ -577,7 +577,7 @@
             "open_issues": 63,
             "owner": "qq547276542",
             "repo": "Agriculture_KnowledgeGraph",
-            "stars": 4409,
+            "stars": 4408,
             "topics": [
               "knowledge-graph",
               "named-entity-recognition",
@@ -794,7 +794,7 @@
             "open_issues": 304,
             "owner": "jina-ai",
             "repo": "clip-as-service",
-            "stars": 12840,
+            "stars": 12841,
             "topics": [
               "bert",
               "bert-as-service",
@@ -831,7 +831,7 @@
             "open_issues": 402,
             "owner": "doccano",
             "repo": "doccano",
-            "stars": 10820,
+            "stars": 10821,
             "topics": [
               "annotation-tool",
               "data-labeling",
@@ -970,7 +970,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T02:01:24.297Z",
+    "last_updated": "2026-11-30T02:41:20.171Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of some materials of knowledge graph question answering",
